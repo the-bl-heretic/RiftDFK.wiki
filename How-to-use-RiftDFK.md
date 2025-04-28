@@ -82,8 +82,8 @@ To utilize gravity:
 
 #  Credits
 
-- Made by **YOU**.
-- Borrowed from bleeding-edge physics sandbox software like Bonelab, Boneworks, and native Unity physics.
+- Made by **The BL Heretic**.
+
 
 ---
 
