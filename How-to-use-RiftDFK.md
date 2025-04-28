@@ -19,7 +19,7 @@ To install RiftDFK into your project and start using strong custom physics, foll
 
 ---
 
-## 🔧 2. Initializing the Rift Kernel
+##  2. Initializing the Rift Kernel
 
 The **Rift Kernel** is the core of RiftDFK — it handles all physical interactions.
 
